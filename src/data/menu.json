@@ -1,0 +1,52 @@
+{
+  "kahvalti": [
+    { "ad": "Tek Kişilik Kahvaltı", "fiyat": 360 },
+    { "ad": "Serpme Kahvaltı", "fiyat": 1050 },
+    { "ad": "Sahanda Yumurta", "fiyat": 90 },
+    { "ad": "Sucuklu Yumurta", "fiyat": 220 },
+    { "ad": "Çakallı Menemeni", "fiyat": 180 },
+    { "ad": "Kuymak", "fiyat": 250 },
+    { "ad": "Kavurmalı Yumurta", "fiyat": 280 },
+    { "ad": "Porsiyon Cips", "fiyat": 150 }
+  ],
+  "ana_yemekler": [
+    { "ad": "Ottoman Steak", "fiyat": 900 },
+    { "ad": "Kuzu Pirzola", "fiyat": 660 },
+    { "ad": "Kuzu Şiş", "fiyat": 650 },
+    { "ad": "Tereyağında Sıcak Antrikot", "fiyat": 680 },
+    { "ad": "Antrikot", "fiyat": 450 },
+    { "ad": "Akçaabat Köfte", "fiyat": 370 },
+    { "ad": "Akçaabat Köfte (1 kg)", "fiyat": 1650 },
+    { "ad": "Kendini Çökertme Sanan Köfte", "fiyat": 420 },
+    { "ad": "Domates Soslu Köfte", "fiyat": 420 },
+    { "ad": "Sac Kavurma", "fiyat": 390 },
+    { "ad": "Çökertme", "fiyat": 550 },
+    { "ad": "Hamburger", "fiyat": 270 },
+    { "ad": "Hamburger (Cheddarlı)", "fiyat": 320 },
+    { "ad": "Double Burger", "fiyat": 580 },
+    { "ad": "Levrek Buğulama", "fiyat": 490 },
+    { "ad": "Tavuk Şiş", "fiyat": 330 }
+  ],
+  "salatalar": [
+    { "ad": "Çoban Salata (Tek Kişilik)", "fiyat": 85 },
+    { "ad": "Çoban Salata (Çift Kişilik)", "fiyat": 160 },
+    { "ad": "Mevsim Salata (Tek Kişilik)", "fiyat": 85 },
+    { "ad": "Mevsim Salata (Çift Kişilik)", "fiyat": 160 }
+  ],
+  "icecekler": {
+    "soguk": [
+      { "ad": "Su", "fiyat": 30 },
+      { "ad": "Soda", "fiyat": 50 },
+      { "ad": "Ayran", "fiyat": 50 },
+      { "ad": "Coca Cola", "fiyat": 90 },
+      { "ad": "Sprite", "fiyat": 90 },
+      { "ad": "Fanta", "fiyat": 90 },
+      { "ad": "Meyve Suyu", "fiyat": 90 }
+    ],
+    "sicak": [
+      { "ad": "Çay", "fiyat": 30 },
+      { "ad": "Türk Kahvesi", "fiyat": 90 },
+      { "ad": "Nescafe", "fiyat": 90 }
+    ]
+  }
+}

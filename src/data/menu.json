@@ -1,52 +1,52 @@
 {
   "kahvalti": [
-    { "ad": "Tek Kişilik Kahvaltı", "fiyat": 360 },
-    { "ad": "Serpme Kahvaltı", "fiyat": 1050 },
-    { "ad": "Sahanda Yumurta", "fiyat": 90 },
-    { "ad": "Sucuklu Yumurta", "fiyat": 220 },
-    { "ad": "Çakallı Menemeni", "fiyat": 180 },
-    { "ad": "Kuymak", "fiyat": 250 },
-    { "ad": "Kavurmalı Yumurta", "fiyat": 280 },
-    { "ad": "Porsiyon Cips", "fiyat": 150 }
+    { "ad": "Tek Kişilik Kahvaltı", "fiyat": 360,  "img": "https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?w=200&h=200&fit=crop&q=80" },
+    { "ad": "Serpme Kahvaltı",      "fiyat": 1050, "img": "https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?w=200&h=200&fit=crop&q=80" },
+    { "ad": "Sahanda Yumurta",      "fiyat": 90,   "img": "https://images.unsplash.com/photo-1525351484163-7529414344d8?w=200&h=200&fit=crop&q=80" },
+    { "ad": "Sucuklu Yumurta",      "fiyat": 220,  "img": "https://images.unsplash.com/photo-1482049016688-2d3e1b311543?w=200&h=200&fit=crop&q=80" },
+    { "ad": "Çakallı Menemeni",     "fiyat": 180,  "img": "https://images.unsplash.com/photo-1590301157890-4810ed352733?w=200&h=200&fit=crop&q=80" },
+    { "ad": "Kuymak",               "fiyat": 250,  "img": "https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?w=200&h=200&fit=crop&q=80" },
+    { "ad": "Kavurmalı Yumurta",    "fiyat": 280,  "img": "https://images.unsplash.com/photo-1510693206972-df098062cb71?w=200&h=200&fit=crop&q=80" },
+    { "ad": "Porsiyon Cips",        "fiyat": 150,  "img": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=200&h=200&fit=crop&q=80" }
   ],
   "ana_yemekler": [
-    { "ad": "Ottoman Steak", "fiyat": 900 },
-    { "ad": "Kuzu Pirzola", "fiyat": 660 },
-    { "ad": "Kuzu Şiş", "fiyat": 650 },
-    { "ad": "Tereyağında Sıcak Antrikot", "fiyat": 680 },
-    { "ad": "Antrikot", "fiyat": 450 },
-    { "ad": "Akçaabat Köfte", "fiyat": 370 },
-    { "ad": "Akçaabat Köfte (1 kg)", "fiyat": 1650 },
-    { "ad": "Kendini Çökertme Sanan Köfte", "fiyat": 420 },
-    { "ad": "Domates Soslu Köfte", "fiyat": 420 },
-    { "ad": "Sac Kavurma", "fiyat": 390 },
-    { "ad": "Çökertme", "fiyat": 550 },
-    { "ad": "Hamburger", "fiyat": 270 },
-    { "ad": "Hamburger (Cheddarlı)", "fiyat": 320 },
-    { "ad": "Double Burger", "fiyat": 580 },
-    { "ad": "Levrek Buğulama", "fiyat": 490 },
-    { "ad": "Tavuk Şiş", "fiyat": 330 }
+    { "ad": "Ottoman Steak",                "fiyat": 900,  "img": "https://images.unsplash.com/photo-1544025162-d76538999ca8?w=200&h=200&fit=crop&q=80" },
+    { "ad": "Kuzu Pirzola",                 "fiyat": 660,  "img": "https://images.unsplash.com/photo-1432139509613-5c4255a1d714?w=200&h=200&fit=crop&q=80" },
+    { "ad": "Kuzu Şiş",                     "fiyat": 650,  "img": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=200&h=200&fit=crop&q=80" },
+    { "ad": "Tereyağında Sıcak Antrikot",   "fiyat": 680,  "img": "https://images.unsplash.com/photo-1558030006-450675393462?w=200&h=200&fit=crop&q=80" },
+    { "ad": "Antrikot",                     "fiyat": 450,  "img": "https://images.unsplash.com/photo-1546964124-0cce460a3df1?w=200&h=200&fit=crop&q=80" },
+    { "ad": "Akçaabat Köfte",               "fiyat": 370,  "img": "https://images.unsplash.com/photo-1529042410759-befb1204b468?w=200&h=200&fit=crop&q=80" },
+    { "ad": "Akçaabat Köfte (1 kg)",        "fiyat": 1650, "img": "https://images.unsplash.com/photo-1529042410759-befb1204b468?w=200&h=200&fit=crop&q=80" },
+    { "ad": "Kendini Çökertme Sanan Köfte", "fiyat": 420,  "img": "https://images.unsplash.com/photo-1529042410759-befb1204b468?w=200&h=200&fit=crop&q=80" },
+    { "ad": "Domates Soslu Köfte",          "fiyat": 420,  "img": "https://images.unsplash.com/photo-1529042410759-befb1204b468?w=200&h=200&fit=crop&q=80" },
+    { "ad": "Sac Kavurma",                  "fiyat": 390,  "img": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&h=200&fit=crop&q=80" },
+    { "ad": "Çökertme",                     "fiyat": 550,  "img": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=200&h=200&fit=crop&q=80" },
+    { "ad": "Hamburger",                    "fiyat": 270,  "img": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=200&h=200&fit=crop&q=80" },
+    { "ad": "Hamburger (Cheddarlı)",        "fiyat": 320,  "img": "https://images.unsplash.com/photo-1553979459-d2229ba7433b?w=200&h=200&fit=crop&q=80" },
+    { "ad": "Double Burger",                "fiyat": 580,  "img": "https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?w=200&h=200&fit=crop&q=80" },
+    { "ad": "Levrek Buğulama",              "fiyat": 490,  "img": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=200&h=200&fit=crop&q=80" },
+    { "ad": "Tavuk Şiş",                    "fiyat": 330,  "img": "https://images.unsplash.com/photo-1606728035253-49e8a23146de?w=200&h=200&fit=crop&q=80" }
   ],
   "salatalar": [
-    { "ad": "Çoban Salata (Tek Kişilik)", "fiyat": 85 },
-    { "ad": "Çoban Salata (Çift Kişilik)", "fiyat": 160 },
-    { "ad": "Mevsim Salata (Tek Kişilik)", "fiyat": 85 },
-    { "ad": "Mevsim Salata (Çift Kişilik)", "fiyat": 160 }
+    { "ad": "Çoban Salata (Tek Kişilik)",  "fiyat": 85,  "img": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=200&h=200&fit=crop&q=80" },
+    { "ad": "Çoban Salata (Çift Kişilik)", "fiyat": 160, "img": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=200&h=200&fit=crop&q=80" },
+    { "ad": "Mevsim Salata (Tek Kişilik)", "fiyat": 85,  "img": "https://images.unsplash.com/photo-1540420773420-3366772f4999?w=200&h=200&fit=crop&q=80" },
+    { "ad": "Mevsim Salata (Çift Kişilik)","fiyat": 160, "img": "https://images.unsplash.com/photo-1540420773420-3366772f4999?w=200&h=200&fit=crop&q=80" }
   ],
   "icecekler": {
     "soguk": [
-      { "ad": "Su", "fiyat": 30 },
-      { "ad": "Soda", "fiyat": 50 },
-      { "ad": "Ayran", "fiyat": 50 },
-      { "ad": "Coca Cola", "fiyat": 90 },
-      { "ad": "Sprite", "fiyat": 90 },
-      { "ad": "Fanta", "fiyat": 90 },
-      { "ad": "Meyve Suyu", "fiyat": 90 }
+      { "ad": "Su",         "fiyat": 30, "img": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?w=200&h=200&fit=crop&q=80" },
+      { "ad": "Soda",       "fiyat": 50, "img": "https://images.unsplash.com/photo-1581006852262-e4307cf6283a?w=200&h=200&fit=crop&q=80" },
+      { "ad": "Ayran",      "fiyat": 50, "img": "https://images.unsplash.com/photo-1563227812-0ea4c22e6cc8?w=200&h=200&fit=crop&q=80" },
+      { "ad": "Coca Cola",  "fiyat": 90, "img": "https://images.unsplash.com/photo-1554866585-cd94860890b7?w=200&h=200&fit=crop&q=80" },
+      { "ad": "Sprite",     "fiyat": 90, "img": "https://images.unsplash.com/photo-1625772299848-391b6a87d7b3?w=200&h=200&fit=crop&q=80" },
+      { "ad": "Fanta",      "fiyat": 90, "img": "https://images.unsplash.com/photo-1624517452488-04061fc9f0f4?w=200&h=200&fit=crop&q=80" },
+      { "ad": "Meyve Suyu", "fiyat": 90, "img": "https://images.unsplash.com/photo-1600271886742-f049cd451bba?w=200&h=200&fit=crop&q=80" }
     ],
     "sicak": [
-      { "ad": "Çay", "fiyat": 30 },
-      { "ad": "Türk Kahvesi", "fiyat": 90 },
-      { "ad": "Nescafe", "fiyat": 90 }
+      { "ad": "Çay",          "fiyat": 30, "img": "https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=200&h=200&fit=crop&q=80" },
+      { "ad": "Türk Kahvesi", "fiyat": 90, "img": "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?w=200&h=200&fit=crop&q=80" },
+      { "ad": "Nescafe",      "fiyat": 90, "img": "https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=200&h=200&fit=crop&q=80" }
     ]
   }
 }
